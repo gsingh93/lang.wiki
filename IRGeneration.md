@@ -1,1 +1,1 @@
-Test link to [Grammar](wiki/Grammar)
+Test link to [Grammar](Grammar)
