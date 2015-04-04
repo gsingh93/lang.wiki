@@ -14,8 +14,10 @@ expr_stmt := expr ';'
 return_stmt := 'return' expr ';'
 assign_stmt := ident '=' expr ';'
 
-expr := ident | num | 'true' | 'false' | bin_expr
+expr := ident | num | 'true' | 'false' | bin_expr | func_call_expr
+func_call_expr := ident '(' param_list ')'
+param_list := expr { ',' expr }
 num := digit { digit }
 bin_expr := expr op expr
-op = '+' | '-' | '*' | '/'
+op := '+' | '-' | '*' | '/'
 ```
